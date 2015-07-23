@@ -1,5 +1,3 @@
-
-## 3. Choose a Test
 Complete one of the following QA tasks.
 
 * Creating an Account & Signing In
