@@ -1,5 +1,7 @@
 ### Android App Test Scripts
 We've broken up the testing script for the Android app into separate sections, listed below. Listed with each section is the sample issue that we're using to generate new issues.
+
+**Sample Issues**
 * Account Basics
   https://github.com/mozilla/webmaker-core/issues/395
 * Viewing a Project - https://github.com/mozilla/webmaker-core/issues/396
