@@ -1,4 +1,4 @@
-Complete one of the following QA tasks.
+Choose one of the following QA tasks. Follow the steps outlined in each document. If you find problems, then you can add a description of the problem at the bottom of each document, or create a new github issue to describe them. The instructions for doing this are outlined in each task.
 
 **Webmaker Android App**
 * [Creating an Account & Signing In](https://docs.google.com/a/mozilla.com/document/d/1eY9LTiLSZuX9XQM_55mMAwWvqN_lh-ekx21A436abK0/edit?usp=sharing)
