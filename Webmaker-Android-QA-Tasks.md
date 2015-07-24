@@ -1,6 +1,6 @@
 Complete one of the following QA tasks.
 
-* Creating an Account & Signing In
+* [Creating an Account & Signing In](https://docs.google.com/a/mozilla.com/document/d/1eY9LTiLSZuX9XQM_55mMAwWvqN_lh-ekx21A436abK0/edit?usp=sharing)
 * View Project
 * Create & Delete Project
 * Editing Basics
