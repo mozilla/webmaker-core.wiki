@@ -5,5 +5,5 @@ Complete one of the following QA tasks.
 * [Creating & Deleting Projects](https://docs.google.com/a/mozilla.com/document/d/1smLaSKXBNGBI-uGNJuNKPhtwVxxAcj6bwaUfVuPRAE8/edit?usp=sharing)
 * [Project Editing Basics](https://docs.google.com/a/mozilla.com/document/d/1BbJzXlpg_TzgW_j8R7kw5PK0X4XH6rvOSy5NF7Vvsnw/edit?usp=sharing)
 * [Image Element](https://docs.google.com/a/mozilla.com/document/d/1II1TqIUCS0XsNigT41jSUgCBIsWvsHb2SEfjYZyHeeE/edit?usp=sharing)
-* Button Element
+* [Button Element](https://docs.google.com/a/mozilla.com/document/d/1DYRnQJ2BcG_AhXheJD6nL9BMr2KCKrfOgXrRbPF75HQ/edit?usp=sharing)
 * Text Element
