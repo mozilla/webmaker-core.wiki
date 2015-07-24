@@ -2,8 +2,8 @@ Complete one of the following QA tasks.
 
 * [Creating an Account & Signing In](https://docs.google.com/a/mozilla.com/document/d/1eY9LTiLSZuX9XQM_55mMAwWvqN_lh-ekx21A436abK0/edit?usp=sharing)
 * [View Project](https://docs.google.com/a/mozilla.com/document/d/1WWdQ4b8z2mB3XsRPcpbVbRdW5OcBUBiVbHK_PZJV9ZY/edit?usp=sharing)
-* Create & Delete Project
-* Editing Basics
+* [Creating & Deleting Projects](https://docs.google.com/a/mozilla.com/document/d/1smLaSKXBNGBI-uGNJuNKPhtwVxxAcj6bwaUfVuPRAE8/edit?usp=sharing)
+* [Project Editing Basics](https://docs.google.com/a/mozilla.com/document/d/1BbJzXlpg_TzgW_j8R7kw5PK0X4XH6rvOSy5NF7Vvsnw/edit?usp=sharing)
 * [Image Element](https://docs.google.com/a/mozilla.com/document/d/1II1TqIUCS0XsNigT41jSUgCBIsWvsHb2SEfjYZyHeeE/edit?usp=sharing)
 * Button Element
 * Text Element
