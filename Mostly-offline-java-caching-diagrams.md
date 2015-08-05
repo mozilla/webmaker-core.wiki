@@ -1,13 +1,10 @@
-This code switches the following page operations from "routed through api.wmo for every operation" to a queued modification system, where all modifications are aggregated and then communicated all at once to api.wmo when the page view is left to return to the project view:
+The following page operations were switched from from "routed through api.wmo for every operation" to a queued modification system, where all modifications are aggregated and then communicated all at once to api.wmo when the page view is left to return to the project view:
 
 1. element creation
 2. element deletion
 3. element modification en-place (translation, rotation, zoom)
 4. element modification by using the "edit" functionality
-
-This patch relies on work done in https://github.com/cadecairos/api.webmaker.org/tree/bulk, as well as on https://github.com/pomax/webmaker-android/tree/javaapi. The first for obvious reasons, the second for a Java/JS bridge that allows any view to short-term cache data (keyed by a namespacing string) on the Java side while the app switching out its WebViews, so that the new view can retrieve the cached data and continue working with it. This is specifically used to allow a page to cache the "to edit" element on the Java side of our app, so that the Element editor view can then pluck it out of cache, for users to modify. Returning to the Page view then runs the process in reverse, caching the edited element in Java, which the page view can then fetch back out and update itself accordingly.
-
-Detailed instructions on how this patch can be tested in full can be found in the following gist: https://gist.github.com/Pomax/ef669245d93e3cba4bf4
+4. link element modification by using the "set destination" button
 
 The diagrams of how things work, with java-caching and bulk-save when leaving "page" for "project:
 
