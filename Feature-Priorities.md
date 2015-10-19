@@ -1,4 +1,4 @@
-The Webmaker team has identified a few areas of focus to advance the project. These frame our features and bug fixes in terms of the needs of our users. To help set priorities as we iterate toward a well rounded product experience. 
+The Webmaker team has identified a few areas of focus to advance the project. These frame our features and bug fixes in terms of the needs of our users ... and help set priorities as we iterate toward a well rounded product experience. 
 
 > This is a draft doc. Items in the lists below will be filed, labeled, and removed from this page.
 
@@ -8,7 +8,7 @@ Users need to discover content that fits their interests and needs. When Webmake
 
 Issues labeled **[Unlock Discover](https://github.com/mozilla/webmaker-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22Goal+Unlock+Discover%22)**
 
-Issues to file or label:  
+Issues to file, label, delete from here:  
  - Foster and surface first-rate content
  - Link from usernames to user project lists
  - Add #hashtags to link and find related content
@@ -24,7 +24,7 @@ Users struggle to create and share rich content via mobile devices. When Webmake
 
 Issues labeled **[Goal Ease Creation](https://github.com/mozilla/webmaker-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22Goal+Ease+creation%22)**
 
-Issues to file or label:  
+Issues to file, label, delete from here:  
  - Add padding to element only if necessary for touch target [to be filed]
  - Offer better control over z-index or how elements stack (Send to Front/Back, lock element, keep text above images always)
  - Include page-to-page nav within the editor (users add nav b/c they aren't thinking about their audiences slightly different experience)
@@ -43,7 +43,7 @@ Users need a tool that helps them create project that captures their imagination
 
 Issues labeled **[Goal Raise the roof](https://github.com/mozilla/webmaker-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22Goal+Raise+the+roof%22)**
 
-Issues to file or label:  
+Issues to file, label, delete from here:  
  - Add "link to URL" as a destination option for links by users in projects
  - Add custom page background colors
  - Allow users to set start page
@@ -58,6 +58,6 @@ Users need to know that they contribute a web of content and people. Do this wel
 
 Issues labeled **[Goal Engage Users](https://github.com/mozilla/webmaker-core/labels/Goal%20Engage%20Users)**
 
-Issues to file or label:  
+Issues to file, label, delete from here:  
  - Notify users when their project is remixed, shared, or favorited. 
  - Show users content and people that are related to the topics expressed in their projects.  
