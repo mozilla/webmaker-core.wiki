@@ -9,3 +9,5 @@
 - Check crash logs to ensure that no significant problems were reported.
 - Promote beta APK to production.
 - Send out email with release notes.
+- File issues for follow up research.
+- Close the release ticket.
