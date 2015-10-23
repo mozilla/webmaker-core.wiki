@@ -2,6 +2,8 @@ The Webmaker team has identified a few areas of focus to advance the project. Th
 
 > This is a draft doc. Items in the lists below will be filed, labeled, and removed from this page.
 
+Current priorities: 
+
 # Unlock discover
 
 Users need to discover content that fits their interests and needs. When Webmaker does this well, we can connect users not only to content, but to each other, extending the impact of the network.  
@@ -36,6 +38,10 @@ Issues to file, label, delete from here:
  - Reduce steps to add a link
  - Ease scrolling of element editor view [filed]
 
+
+***
+
+Priorities on hold:
 
 # Raise project ceiling
 
