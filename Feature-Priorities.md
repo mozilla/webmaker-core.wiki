@@ -40,13 +40,17 @@ Issues labeled **[Goal Engage Users](https://github.com/mozilla/webmaker-core/la
 
 
 Unlock discover Issues to file, label, delete from here:  
- - Foster and surface first-rate content
  - ~~Link from usernames to user project lists~~
  - ~~Add #hashtags to link and find related content~~
- - Add project titles to the in-app viewer
- - Add a "Favorites" system 
- - Re-enable swipe between pages within projects
- - Add "link to hashtag" as a destination option for links by users in projects
+ - Foster and surface first-rate content
+  - ~~Add a "Favorites" system~~
+  - ~~Make it easier to flag featured projects~~
+  - ~~Shuffle featured projects in Discover~~
+  - ~~Add first-rate content to Webmaker~~
+
+ - ~~Add project titles to the in-app viewer~~
+ - ~~Re-enable swipe between pages within projects~~
+ - ~~Add "link to hashtag" as a destination option for links by users in projects~~
 
 Ease creation Issues to file, label, delete from here:  
  - ~~Add padding to element only if necessary for touch target~~
