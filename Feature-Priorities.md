@@ -41,24 +41,24 @@ Issues labeled **[Goal Engage Users](https://github.com/mozilla/webmaker-core/la
 
 Unlock discover Issues to file, label, delete from here:  
  - Foster and surface first-rate content
- - Link from usernames to user project lists
- - Add #hashtags to link and find related content
+ - ~~Link from usernames to user project lists~~
+ - ~~Add #hashtags to link and find related content~~
  - Add project titles to the in-app viewer
  - Add a "Favorites" system 
  - Re-enable swipe between pages within projects
  - Add "link to hashtag" as a destination option for links by users in projects
 
-ease creation Issues to file, label, delete from here:  
- - Add padding to element only if necessary for touch target [to be filed]
- - Offer better control over z-index or how elements stack (Send to Front/Back, lock element, keep text above images always)
- - Include page-to-page nav within the editor (users add nav b/c they aren't thinking about their audiences slightly different experience)
- - Add feature to copy & paste or duplicate an element
- - Persist most recent style on new elements
- - Snap elements to horizontal rotation
- - Add ability to duplicate a page
- - Add ability to move pages
- - Reduce steps to add a link
- - Ease scrolling of element editor view [filed]
+Ease creation Issues to file, label, delete from here:  
+ - ~~Add padding to element only if necessary for touch target~~
+ - ~~Offer better control over z-index or how elements stack~~
+ - ~~Snap elements to horizontal rotation~~
+ - ~~Reduce steps to add a link~~
+ - ~~Ease scrolling of element editor view~~
+ - ~~Add ability to move pages~~
+ - ~~Add ability to duplicate a page~~
+ - ~~Add feature to copy & paste or duplicate an element~~
+ - ~~Persist most recent style on new elements~~
+ - ~~Include page-to-page nav within the editor~~
 
 
 Raise ceiling Issues to file, label, delete from here:  
