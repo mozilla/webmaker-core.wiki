@@ -1,5 +1,7 @@
+To help with QA, first become a beta tester for the Android app: https://play.google.com/apps/testing/org.mozilla.webmaker
+
 ### Sample Issues
-We've broken up the testing of Webmaker into separate QA scripts, listed below.Listed with each section is the sample issue that we're using to generate new issues.
+We've broken up the testing of Webmaker into separate QA scripts, listed below. Listed with each section is the sample issue that we're using to generate new issues.
 
 **Sample Issues**
 * Account Basics - https://github.com/mozilla/webmaker-core/issues/395
