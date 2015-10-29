@@ -1,3 +1,7 @@
+Note: Want to help with QA? Start here: https://github.com/mozilla/webmaker-core/wiki/Webmaker-QA-Template-Issues
+
+***
+
 Step one: Become a beta tester for the Android app: https://play.google.com/apps/testing/org.mozilla.webmaker
 
 Step two: Choose one of the following QA tasks. Follow the steps outlined in each document. If you find problems, then you can add a description of the problem at the bottom of each document, or create a new github issue to describe them. The instructions for doing this are outlined in each task.
