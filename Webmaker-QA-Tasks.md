@@ -1,4 +1,4 @@
-Note: Want to help with QA? Start here: https://github.com/mozilla/webmaker-core/wiki/Webmaker-QA-Template-Issues
+**Want to help with QA?** Start here: https://github.com/mozilla/webmaker-core/wiki/Webmaker-QA-Template-Issues
 
 ***
 
