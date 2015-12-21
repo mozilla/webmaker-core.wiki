@@ -1,3 +1,11 @@
+### UI Design Toolkit
+
+The UI Design Toolkit contains the major user interface elements, colours, and patterns used throughout the app. The toolkit will give you what you need to start contributing to this project.
+
+![UI Design Toolkit](https://dl.dropboxusercontent.com/u/43783651/Mozilla/Android/UI%20Toolkit.png)
+
+---
+
 ### Webmaker Favourites
 
 In our quest to unlock Discover, we want to introduce Favourites to Webmaker. Favourites will allow users to appreciate the work of others, while maintaining a visual bookmarking system of their preferred projects.
