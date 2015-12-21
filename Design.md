@@ -1,7 +1,7 @@
 ## Overview
 
-- [UI Design Toolkit](https://github.com/mozilla/webmaker-core/wiki/Design/ui-design-toolkit)
-- [Webmaker Favourites](https://github.com/mozilla/webmaker-core/wiki/Design/webmaker-favourites)
+- [UI Design Toolkit](https://github.com/mozilla/webmaker-core/wiki/Design#ui-design-toolkit)
+- [Webmaker Favourites](https://github.com/mozilla/webmaker-core/wiki/Design#webmaker-favourites)
 
 ---
 
