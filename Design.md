@@ -12,3 +12,5 @@ The Sketch file with the UI for Webmaker Favourites can be found here: https://d
 ![Webmaker Favourites Annotation](https://dl.dropboxusercontent.com/u/43783651/Mozilla/Favourites%20Annotations.png)
 
 ---
+
+If you have any questions on these Designs, reach out to [ricardo@mozillafoundation.org](ricardo@mozillafoundation.org) or [mw@mozillafoundation.org](mw@mozillafoundation.org).
