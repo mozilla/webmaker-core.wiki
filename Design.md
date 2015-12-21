@@ -3,6 +3,8 @@
 - [UI Design Toolkit](https://github.com/mozilla/webmaker-core/wiki/Design/ui-design-toolkit)
 - [Webmaker Favourites](https://github.com/mozilla/webmaker-core/wiki/Design/webmaker-favourites)
 
+---
+
 ### UI Design Toolkit
 
 The UI Design Toolkit contains the major user interface elements, colours, and patterns used throughout the app. The toolkit will give you what you need to start contributing to this project.
