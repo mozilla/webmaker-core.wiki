@@ -28,4 +28,4 @@ The Sketch file with the UI for Webmaker Favourites can be found here: https://d
 
 ---
 
-If you have any questions on these Designs, reach out to [ricardo@mozillafoundation.org](ricardo@mozillafoundation.org) or mw [where? at...] mozillafoundation.org.
+If you have any questions on these Designs, reach out to [ricardo@mozillafoundation.org](ricardo@mozillafoundation.org) or Matthew at [mw@mozillafoundation.org](mozillafoundation.org).
